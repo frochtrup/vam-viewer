@@ -1,4 +1,4 @@
 # Video Asset Manager – Viewer
 
-Built read-only viewer, published automatically from commit 98001ac of a private repository.
+Built read-only viewer, published automatically from commit 53fa9af of a private repository.
 It contains no data: the viewer opens an index file the user picks on the device.
